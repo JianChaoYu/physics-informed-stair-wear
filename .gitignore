@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+experiment_outputs/
+mcmc_outputs/
+public_case_outputs/
+public_case_fit_outputs/
+public_surface_outputs/
+paper_figures/
+outputs/
